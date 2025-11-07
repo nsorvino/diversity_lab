@@ -1,0 +1,16 @@
+order_id,customer_id,order_date,amount,product_category
+O001,C001,2/1/23,120,Electronics
+O002,C002,2/5/23,75,Home
+O003,C003,2/25/23,210,Electronics
+O004,C001,3/3/23,180,Clothing
+O005,C004,3/10/23,95,Home
+O006,C005,3/15/23,130,Clothing
+O007,C002,3/18/23,220,Electronics
+O008,C006,3/25/23,90,Clothing
+O009,C007,4/2/23,310,Electronics
+O010,C008,4/5/23,150,Home
+O011,C009,4/7/23,50,Clothing
+O012,C010,4/10/23,200,Electronics
+O013,C005,4/15/23,140,Clothing
+O014,C002,4/20/23,90,Home
+O015,C006,4/25/23,130,Electronics

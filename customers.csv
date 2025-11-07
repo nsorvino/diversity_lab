@@ -1,0 +1,11 @@
+customer_id,signup_date,region
+c001,1/15/23,north
+c002,2/2/23,south
+C003,2/20/23,East
+C004,3/1/23,West
+C005,3/5/23,North
+C006,3/10/23,South
+C007,3/12/23,East
+C008,3/20/23,North
+C009,3/25/23,West
+C010,4/1/23,South
